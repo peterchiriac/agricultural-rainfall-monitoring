@@ -4,13 +4,6 @@ A Python and DuckDB data pipeline for processing Environment Agency rainfall dat
 
 The project collects rainfall readings from the Environment Agency Real Time flood-monitoring API, preserves the raw response, transforms the data into a relational model, and produces a daily rainfall summary for visualisation in Tableau.
 
-## About Me
-
-My interest in data engineering has grown through working on my own projects. The more I’ve explored the field, the more I’ve felt that the work suits the way I naturally think. I enjoy breaking complex problems down, understanding how different parts of a system fit together, and looking for solutions that are both practical and elegant. I’m naturally driven to study and learn new things, and I’ve found the process of encountering problems, working through them and coming out more capable on the other side genuinely rewarding.
-
-I applied to The Information Lab because of the opportunity to be trained across a broad data engineering stack and then put those skills into practice working with real clients. The combination of hands-on training, coaching and experience working alongside data engineers on real projects is particularly attractive to me.
-
-I think one of my strengths is how I respond when things aren’t working. I don’t tend to get discouraged by setbacks; my instinct is to work out what I can do next, ask questions when I need to, and keep going until I understand the problem. I’m open to feedback and enjoy being challenged, which I think would make me a good fit for the coaching environment at The Data School.
 
 ## Project Purpose and Use Case
 
